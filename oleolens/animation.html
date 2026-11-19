@@ -34,25 +34,20 @@
   /* UVC LED */
   .uvc{width:8px;height:8px;border-radius:50%;background:#8844ff;animation:uvcFlash 2.4s ease-in-out infinite;box-shadow:0 0 6px rgba(136,68,255,.6)}
   @keyframes uvcFlash{0%,40%,100%{opacity:.3}50%,90%{opacity:1;box-shadow:0 0 12px rgba(136,68,255,.9)}}
-  /* Sample tray -->
+  /* Sample tray */
   .tray{position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:50px;height:8px;background:#3d4249;border-radius:0 0 8px 8px;border:1px solid #14a9b8}
   /* Tray sliding animation */
   .tray-slide{animation:traySlide 4.8s ease-in-out infinite}
   @keyframes traySlide{0%,40%,100%{transform:translateX(-50%) translateY(0)}50%,90%{transform:translateX(-50%) translateY(14px)}}
   /* Power button */
   .power-btn{position:absolute;top:115px;right:-4px;width:8px;height:22px;background:#3d4249;border-radius:0 4px 4px 0;border:1px solid #4d5259}
-  /* Status bar -->
+  /* Status bar */
   .status-bar{position:absolute;top:115px;right:8px;width:4px;height:22px;border-radius:2px;overflow:hidden;background:#0a1520}
   .status-fill{width:100%;background:linear-gradient(to bottom,#39d353,#14a9b8);animation:statusPulse 2.4s ease-in-out infinite}
   @keyframes statusPulse{0%,100%{height:30%}50%{height:100%}}
 
-  /* Clip-on body -->
-  .clipon{width:72px;height:56px;background:#2d3139;border-radius:8px;position:relative;border:2px solid #14a9b8;box-shadow:0 4px 16px rgba(0,0,0,.5);flex-shrink:0}
-  .clipon-label{position:absolute;top:4px;left:0;right:0;text-align:center;font-family:monospace;font-size:7px;color:#14a9b8;font-weight:700;letter-spacing:.06em}
-  .clipon-lens{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:24px;height:24px;border-radius:50%;border:2px solid #14a9b8;background:#0a1520;box-shadow:0 0 8px rgba(20,169,184,.4);animation:ledPulse 2s ease-in-out infinite 0.3s}
-  .clip-arm{position:absolute;top:-14px;left:8px;right:8px;height:14px;background:#2d3139;border-radius:4px 4px 0 0;border:2px solid #3d4249;border-bottom:none}
 
-  /* Info panel -->
+  /* Info panel */
   .info-panel{display:flex;flex-direction:column;gap:8px;flex:1;max-width:180px}
   .info-title{font-family:Georgia,serif;font-size:18px;font-weight:700;color:#14a9b8;line-height:1.1}
   .info-sub{font-size:10px;color:#7ab8e8;line-height:1.5}
@@ -73,11 +68,11 @@
   .dobi-reading{background:#0a1520;border:1px solid #14a9b8;border-radius:6px;padding:6px 8px;font-family:monospace;font-size:9px;color:#7ab8e8}
   .dobi-val{font-size:18px;font-weight:700;color:#39d353;animation:pulse 2.4s ease-in-out infinite}
 
-  /* Beam animation -->
+  /* Beam animation */
   .beam{position:absolute;bottom:70px;left:60px;width:3px;height:40px;background:linear-gradient(to bottom, rgba(136,68,255,.8), rgba(20,169,184,.6));border-radius:2px;animation:beamScan 2.4s ease-in-out infinite;transform-origin:top center;box-shadow:0 0 8px rgba(136,68,255,.5)}
   @keyframes beamScan{0%,100%{opacity:0.3;height:30px}50%{opacity:0.9;height:48px}}
 
-  /* Background particles -->
+  /* Background particles */
   .scene-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:12px}
   .particle{position:absolute;width:2px;height:2px;border-radius:50%;background:#14a9b8;animation:float 6s ease-in-out infinite}
   @keyframes float{0%,100%{transform:translateY(0) scale(1);opacity:.3}50%{transform:translateY(-20px) scale(1.5);opacity:.7}}
@@ -95,7 +90,6 @@
       <div class="info-title">OleoLens</div>
       <div class="info-sub">Palm oil adulteration &amp;<br>quality detection device</div>
       <div class="tier-row"><span class="tier-dot tier1"></span>Phone app (ML camera)</div>
-      <div class="tier-row"><span class="tier-dot tier2"></span>Phone clip-on (DOBI)</div>
       <div class="tier-row"><span class="tier-dot tier3"></span>Handheld standalone</div>
       <div>
         <div style="font-size:8px;color:#555;font-family:monospace;margin-bottom:3px">SPECTRAL SCAN</div>
@@ -111,9 +105,9 @@
       <div class="dobi-reading">
         <div style="font-size:7px;color:#555;margin-bottom:2px">DOBI READING</div>
         <div class="dobi-val" id="dobiVal">2.31</div>
-        <div style="font-size:7px;color:#39d353;margin-top:1px">PASS — Good quality palm oil</div>
+        <div style="font-size:7px;color:#39d353;margin-top:1px">PASS, good quality palm oil</div>
       </div>
-      <div style="font-size:7px;color:#555;font-family:monospace;margin-top:2px">NSChE 2026 Hackathon · Team Sardauna</div>
+      <div style="font-size:7px;color:#8fa3b8;font-family:monospace;margin-top:2px">Winner, NSChE 2026 Hackathon &middot; Team Sardauna</div>
     </div>
 
     <!-- Handheld device center -->
@@ -139,21 +133,6 @@
       <div class="power-btn"></div>
       <div class="status-bar"><div class="status-fill"></div></div>
       <div class="beam"></div>
-    </div>
-
-    <!-- Clip-on right -->
-    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;flex-shrink:0">
-      <div class="clipon">
-        <div class="clip-arm"></div>
-        <div class="clipon-label">CLIP-ON</div>
-        <div class="clipon-lens"></div>
-      </div>
-      <div style="text-align:center">
-        <div style="font-size:8px;color:#14a9b8;font-family:monospace;font-weight:700">TIER 2</div>
-        <div style="font-size:7px;color:#555;font-family:monospace">446nm + UVC 269nm</div>
-        <div style="font-size:7px;color:#555;font-family:monospace">DOBI colorimetry</div>
-      </div>
-      <div style="font-size:8px;color:#2d3139;font-family:monospace;background:#14a9b8;padding:3px 8px;border-radius:4px;font-weight:700">OpenSCAD 3D</div>
     </div>
   </div>
 </div>
