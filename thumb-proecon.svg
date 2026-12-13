@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" font-family="system-ui,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF5EA"/>
+      <stop offset="100%" stop-color="#F3E7D2"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#B23F16"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)" rx="8"/>
+  <text x="400" y="38" text-anchor="middle" font-size="18" font-weight="700" fill="#8F3010" font-family="Georgia,serif">ProEcon Web: Process Economic Analyser</text>
+  <text x="400" y="58" text-anchor="middle" font-size="12" fill="#4A4137">CAPCOST 2017 · Turton COMd · MACRS · Monte Carlo Simulation</text>
+
+  <!-- Pipeline cards -->
+  <rect x="34" y="84" width="160" height="82" rx="10" fill="#B23F16"/>
+  <text x="114" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">91 Equipment Models</text>
+  <text x="114" y="131" text-anchor="middle" font-size="10.5" fill="#FFD7B8">CAPCOST 2017 bare module</text>
+  <text x="114" y="147" text-anchor="middle" font-size="10.5" fill="#FFD7B8">Pressure &amp; alloy factors</text>
+  <line x1="194" y1="125" x2="224" y2="125" stroke="#B23F16" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="224" y="84" width="160" height="82" rx="10" fill="#1E5A3F"/>
+  <text x="304" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">CEPCI Escalation</text>
+  <text x="304" y="131" text-anchor="middle" font-size="10.5" fill="#c6e8d5">2001 to 2024 index</text>
+  <text x="304" y="147" text-anchor="middle" font-size="10.5" fill="#c6e8d5">FCI, WCI &amp; NETL Class</text>
+  <line x1="384" y1="125" x2="414" y2="125" stroke="#B23F16" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="414" y="84" width="160" height="82" rx="10" fill="#B23F16"/>
+  <text x="494" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Cash Flow &amp; Tax</text>
+  <text x="494" y="131" text-anchor="middle" font-size="10.5" fill="#FFD7B8">Turton COMd model</text>
+  <text x="494" y="147" text-anchor="middle" font-size="10.5" fill="#FFD7B8">MACRS 3 to 20 yr</text>
+  <line x1="574" y1="125" x2="604" y2="125" stroke="#B23F16" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="604" y="84" width="162" height="82" rx="10" fill="#1E5A3F"/>
+  <text x="685" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Risk &amp; Sensitivity</text>
+  <text x="685" y="131" text-anchor="middle" font-size="10.5" fill="#c6e8d5">Monte Carlo P10/P50/P90</text>
+  <text x="685" y="147" text-anchor="middle" font-size="10.5" fill="#c6e8d5">Tornado &amp; breakeven</text>
+
+  <!-- Monte Carlo curve panel -->
+  <rect x="34" y="192" width="350" height="176" rx="10" fill="#fff" stroke="#E0D3BC" stroke-width="1.5"/>
+  <text x="52" y="216" font-size="12" font-weight="700" fill="#1F1A15">NPV Distribution (Monte Carlo)</text>
+  <rect x="62" y="308" width="18" height="32" rx="2" fill="#E6D5BD"/>
+  <rect x="86" y="290" width="18" height="50" rx="2" fill="#D4B692"/>
+  <rect x="110" y="268" width="18" height="72" rx="2" fill="#B23F16" opacity="0.55"/>
+  <rect x="134" y="248" width="18" height="92" rx="2" fill="#B23F16" opacity="0.8"/>
+  <rect x="158" y="232" width="18" height="108" rx="2" fill="#B23F16"/>
+  <rect x="182" y="242" width="18" height="98" rx="2" fill="#1E5A3F"/>
+  <rect x="206" y="256" width="18" height="84" rx="2" fill="#1E5A3F" opacity="0.85"/>
+  <rect x="230" y="276" width="18" height="64" rx="2" fill="#1E5A3F" opacity="0.65"/>
+  <rect x="254" y="294" width="18" height="46" rx="2" fill="#8AA899"/>
+  <rect x="278" y="314" width="18" height="26" rx="2" fill="#C4D4CA"/>
+  <line x1="52" y1="342" x2="364" y2="342" stroke="#4A4137" stroke-width="1"/>
+  <text x="167" y="357" text-anchor="middle" font-size="10" font-weight="700" fill="#B23F16">P50 NPV &amp; IRR</text>
+
+  <!-- Tornado sensitivity panel -->
+  <rect x="414" y="192" width="352" height="176" rx="10" fill="#fff" stroke="#E0D3BC" stroke-width="1.5"/>
+  <text x="432" y="216" font-size="12" font-weight="700" fill="#1F1A15">Tornado Sensitivity &amp; Validation</text>
+  <line x1="590" y1="230" x2="590" y2="348" stroke="#4A4137" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="432" y="250" font-size="10.5" fill="#4A4137">Product Price</text>
+  <rect x="498" y="238" width="92" height="14" rx="2" fill="#B23F16"/>
+  <rect x="590" y="238" width="112" height="14" rx="2" fill="#1E5A3F"/>
+  <text x="432" y="278" font-size="10.5" fill="#4A4137">Feedstock Cost</text>
+  <rect x="518" y="266" width="72" height="14" rx="2" fill="#B23F16"/>
+  <rect x="590" y="266" width="84" height="14" rx="2" fill="#1E5A3F"/>
+  <text x="432" y="306" font-size="10.5" fill="#4A4137">Fixed Capital</text>
+  <rect x="540" y="294" width="50" height="14" rx="2" fill="#B23F16"/>
+  <rect x="590" y="294" width="58" height="14" rx="2" fill="#1E5A3F"/>
+  <text x="432" y="334" font-size="10.5" fill="#4A4137">Discount Rate</text>
+  <rect x="556" y="322" width="34" height="14" rx="2" fill="#B23F16"/>
+  <rect x="590" y="322" width="40" height="14" rx="2" fill="#1E5A3F"/>
+
+  <!-- Footer ribbon -->
+  <rect x="34" y="384" width="732" height="44" rx="8" fill="#1E5A3F"/>
+  <text x="400" y="411" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Offline Browser Tool · Cross-Validated to 1e-7 IRR Precision · Zero Server Dependencies</text>
+</svg>
