@@ -2,15 +2,15 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "usman.engineer" }],
-      "destination": "https://usman-psi.vercel.app/:path*",
+      "destination": "https://usman-psi.vercel.app/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "www.usman.engineer" }],
-      "destination": "https://usman-psi.vercel.app/:path*",
+      "destination": "https://usman-psi.vercel.app/$1",
       "permanent": true
     }
   ],
