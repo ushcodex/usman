@@ -89,8 +89,8 @@
     <div class="info-panel">
       <div class="info-title">OleoLens</div>
       <div class="info-sub">Palm oil adulteration &amp;<br>quality detection device</div>
-      <div class="tier-row"><span class="tier-dot tier1"></span>Phone app (ML camera)</div>
-      <div class="tier-row"><span class="tier-dot tier3"></span>Handheld standalone</div>
+      <div class="tier-row"><span class="tier-dot tier1"></span>Companion mobile app</div>
+      <div class="tier-row"><span class="tier-dot tier3"></span>Multi-wavelength analyzer</div>
       <div>
         <div style="font-size:8px;color:#555;font-family:monospace;margin-bottom:3px">SPECTRAL SCAN</div>
         <div class="spectrum-bar">
@@ -103,11 +103,11 @@
         </div>
       </div>
       <div class="dobi-reading">
-        <div style="font-size:7px;color:#555;margin-bottom:2px">DOBI READING</div>
-        <div class="dobi-val" id="dobiVal">2.31</div>
-        <div style="font-size:7px;color:#39d353;margin-top:1px">PASS, good quality palm oil</div>
+        <div style="font-size:7px;color:#555;margin-bottom:2px">OPTICAL SCREENING</div>
+        <div class="dobi-val" id="dobiVal">0.94</div>
+        <div style="font-size:7px;color:#39d353;margin-top:1px">PASS: Pure palm oil</div>
       </div>
-      <div style="font-size:7px;color:#8fa3b8;font-family:monospace;margin-top:2px">Winner, NSChE 2026 Hackathon &middot; Team Sardauna</div>
+      <div style="font-size:7px;color:#8fa3b8;font-family:monospace;margin-top:2px">NSChE Hackathon &amp; NSE YEFoN Winner</div>
     </div>
 
     <!-- Handheld device center -->
@@ -149,8 +149,8 @@
     p.style.opacity=Math.random()*0.5;
     bg.appendChild(p);
   }
-  // Animate DOBI reading
-  const dobiVals=['2.31','2.28','2.35','1.89','2.42','2.19'];
+  // Animate optical ratio and purity reading
+  const dobiVals=['0.94','0.92','0.96','0.89','0.95','0.93'];
   const purityVals=['94.2%','91.8%','96.1%','88.4%','95.7%','93.3%'];
   let idx=0;
   setInterval(()=>{
