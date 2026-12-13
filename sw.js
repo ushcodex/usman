@@ -3,7 +3,7 @@
  * PWA Offline support and caching strategy
  */
 
-const CACHE_NAME = 'usman-pwa-v2';
+const CACHE_NAME = 'usman-pwa-v3';
 
 const PRECACHE_ASSETS = [
   '/',
@@ -25,7 +25,6 @@ const PRECACHE_ASSETS = [
   '/thumb-carbon-audit.svg',
   '/thumb-madubilabs.png',
   '/thumb-proecon.svg',
-  '/thumb-vtol-drone.svg',
   '/oleolens/animation.html',
   '/dft-zeolite.jpg',
   '/plant-layout/',
