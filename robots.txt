@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 Disallow: /analytics/
 
-Sitemap: https://usman.engineer/sitemap.xml
+Sitemap: https://usman-psi.vercel.app/sitemap.xml
