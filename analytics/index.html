@@ -96,15 +96,12 @@
       letter-spacing: 0.3px;
     }
     .live-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--green);
-      animation: pulse 1.6s infinite ease-in-out;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.8); }
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border: 2px solid var(--green);
+      border-radius: 2px;
+      transform: rotate(45deg);
     }
 
     .header-actions {
@@ -126,12 +123,17 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      transition: all 0.15s;
+      transition: background-color 0.15s, border-color 0.15s, color 0.15s;
     }
-    .btn-chip:hover {
-      background: #FFFFFF;
-      border-color: var(--terra);
-      color: var(--terra);
+    @media (hover: hover) and (pointer: fine) {
+      .btn-chip:hover {
+        background: #FFFFFF;
+        border-color: var(--terra);
+        color: var(--terra);
+      }
+      .auth-btn:hover {
+        background: var(--terra-dark);
+      }
     }
     .btn-chip.active {
       background: var(--terra);
@@ -155,7 +157,7 @@
       border-radius: 16px;
       padding: 1.4rem;
       margin-bottom: 1.8rem;
-      box-shadow: 0 4px 12px rgba(178,63,22,0.08);
+      box-shadow: 0 2px 10px rgba(31, 26, 21, 0.08);
     }
     .setup-banner h3 {
       font-family: var(--font-title);
@@ -223,9 +225,12 @@
       font-family: var(--font-body);
       border: 2px solid var(--line);
       border-radius: 12px;
-      outline: none;
       margin-bottom: 1rem;
       transition: border-color 0.15s;
+    }
+    .auth-input:focus-visible {
+      outline: 2px solid var(--terra);
+      outline-offset: 2px;
     }
     .auth-input:focus {
       border-color: var(--terra);
@@ -241,10 +246,11 @@
       font-size: 1rem;
       font-weight: 800;
       cursor: pointer;
-      transition: background 0.15s;
+      transition: background-color 0.15s;
     }
-    .auth-btn:hover {
-      background: var(--terra-dark);
+    .auth-btn:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
     }
     .auth-err {
       color: #D32F2F;
@@ -435,7 +441,7 @@
       height: 100%;
       background: var(--terra);
       border-radius: 99px;
-      transition: width 0.4s ease-out;
+      transition: opacity 0.3s ease-out;
     }
     .bar-fill.green { background: var(--green); }
     .bar-fill.blue { background: var(--blue); }
@@ -555,8 +561,8 @@
         <button class="btn-chip active" id="btn30d" onclick="setTimeframe('30d')">30 Days</button>
         <button class="btn-chip" id="btn90d" onclick="setTimeframe('90d')">90 Days</button>
         <button class="btn-chip" id="btn1y" onclick="setTimeframe('1y')">1 Year</button>
-        <button class="btn-chip" id="btnall" onclick="setTimeframe('all')" style="border-color:var(--terra);font-weight:800;">♾️ All Time</button>
-        <button class="btn-chip" onclick="fetchStats()" title="Refresh stats">🔄 Refresh</button>
+        <button class="btn-chip" id="btnall" onclick="setTimeframe('all')" style="border-color:var(--terra);font-weight:800;">All Time</button>
+        <button class="btn-chip" onclick="fetchStats()" title="Refresh stats">Refresh</button>
       </div>
     </div>
   </header>
@@ -565,7 +571,7 @@
   <main>
     <!-- Setup Banner (Shown only if env vars not set) -->
     <div id="setupBanner" class="setup-banner" style="display:none;">
-      <h3>⚡ Upstash Redis Configuration Required</h3>
+      <h3>Upstash Redis Configuration Required</h3>
       <p>Your analytics endpoints are deployed! To start storing live traffic, connect a free Upstash Redis database in Vercel:</p>
       <ol class="setup-steps">
         <li>Log in to <a href="https://upstash.com" target="_blank" rel="noopener" style="color:var(--terra-dark);font-weight:800;">Upstash.com</a> and click <b>Create Database</b> (Free tier: 10,000 commands/day).</li>
@@ -707,7 +713,8 @@
     <div class="auth-card">
       <h2>Private Analytics</h2>
       <p>Enter your secret password to unlock your personal site statistics.</p>
-      <input type="password" id="authPassword" class="auth-input" placeholder="Enter ADMIN_PASSWORD..." autofocus>
+      <label for="authPassword" style="display:block;text-align:left;font-size:0.85rem;font-weight:700;margin-bottom:0.35rem;color:var(--muted);">Admin password</label>
+      <input type="password" id="authPassword" class="auth-input" placeholder="Enter ADMIN_PASSWORD" autofocus>
       <button class="auth-btn" onclick="submitAuth()">Unlock Dashboard</button>
       <div class="auth-err" id="authError">Incorrect password. Please try again.</div>
     </div>

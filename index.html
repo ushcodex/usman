@@ -54,23 +54,31 @@ h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.2;margin:0}
 a{color:var(--terra-dark);font-weight:700}
 a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 1.4rem}
-nav{position:sticky;top:0;z-index:10;background:rgba(251,245,234,.97);border-bottom:2px solid var(--line)}
+nav{position:sticky;top:0;z-index:10;background:rgba(251,245,234,.82);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line);box-shadow:inset 0 -1px 0 rgba(255,255,255,.5)}
+@media(prefers-reduced-transparency:reduce){nav{background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none}}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem;flex-wrap:wrap}
 .brand{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
 nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-nav ul a{text-decoration:none;color:var(--ink);font-size:.95rem}
-nav ul a:hover{color:var(--terra)}
-.hero{padding:3.5rem 0 3rem;background:linear-gradient(180deg,var(--sky) 0%,var(--cream) 100%)}
-.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
+nav ul a{text-decoration:none;color:var(--ink);font-size:.95rem;transition:color 150ms ease}
+.hero{position:relative;padding:3.5rem 0 3rem;background:linear-gradient(180deg,var(--sky) 0%,var(--cream) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:center}
 @media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.photo{order:-1;max-width:320px;margin:0 auto}}
 .hello{display:inline-block;background:var(--terra);color:#fff;font-weight:800;padding:.25rem .9rem;border-radius:99px;font-size:.9rem}
 .hero h1{font-size:clamp(2.3rem,5.5vw,3.6rem);margin:1rem 0 .6rem}
 .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:0 0 1.6rem}
 .btns{display:flex;gap:.8rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:12px;font-weight:800;text-decoration:none;border:2.5px solid var(--terra);transition:transform .15s}
+.btn{display:inline-flex;align-items:center;gap:.45rem;min-height:46px;padding:.75rem 1.4rem;border-radius:12px;font-weight:800;text-decoration:none;border:2.5px solid var(--terra);transition:background-color 160ms ease,color 160ms ease,border-color 160ms ease,transform 120ms ease}
 .btn.primary{background:var(--terra);color:#fff}
 .btn.ghost{background:transparent;color:var(--terra-dark)}
-.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.98)}
+.ih-arrow{transition:transform 180ms cubic-bezier(.22,1,.36,1)}
+@media(hover:hover) and (pointer:fine){
+  nav ul a:hover{color:var(--terra)}
+  .btn.primary:hover{background:var(--terra-dark);border-color:var(--terra-dark)}
+  .btn.ghost:hover{background:var(--sand)}
+  .btn:hover .ih-arrow{transform:translateX(3px)}
+}
 .photo{border-radius:50% 50% 24px 24px / 38% 38% 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 14px 34px rgba(31,26,21,.18);aspect-ratio:1/1.08;background:var(--sand)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .facts{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
@@ -92,7 +100,7 @@ h3.sub{font-size:1.35rem;margin:2.2rem 0 1rem;color:var(--green)}
 .visual img,.visual video,.visual iframe{width:100%;height:100%;object-fit:cover;border:none;display:block}
 .card .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
 .card h3{font-size:1.3rem}
-.tag{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}
+.tag{font-size:.82rem;font-weight:800;color:var(--green)}
 .card p{margin:0}
 .card ul{margin:0;padding-left:1.2rem}
 .card li{margin:.25rem 0}
@@ -139,7 +147,7 @@ footer h2{margin-bottom:.8rem}
     <h1>Usman Shehu Ahmad</h1>
     <p class="lead">I am a chemical engineer who designs industrial processes, runs plant simulations, and builds practical tools for energy and agro-processing. I graduated from Ahmadu Bello University Zaria, received my COREN and NSE induction in November 2026, and won first place at both the NSChE Hackathon and the NSE Young Engineers Forum technical paper contest.</p>
     <div class="btns">
-      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn primary" href="#projects">See my projects <svg class="ih-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
       <a class="btn ghost" href="cv.html" target="_blank" rel="noopener" data-track="Download CV">View / Download CV</a>
     </div>
     <div class="facts">

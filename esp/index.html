@@ -51,8 +51,8 @@
   .brand-title{color:white;font-weight:700;font-size:17px;line-height:1.2;}
   .brand-sub{color:#9FB3CC;font-size:11px;}
   .status{display:flex;align-items:center;gap:18px;font-size:13px;}
-  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block;margin-right:6px;}
-  .wifi{color:#8FE3B0;font-family:monospace;}
+  .wifi-icon{width:14px;height:14px;vertical-align:-2px;margin-right:5px;display:inline-block;}
+  .wifi{color:#8FE3B0;font-family:monospace;display:inline-flex;align-items:center;}
   .clock{color:white;font-family:monospace;font-size:15px;letter-spacing:0.5px;}
 
   .wrap{max-width:1100px;margin:0 auto;padding:22px;}
@@ -106,11 +106,11 @@
       <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
       <div>
         <div class="brand-title">ESP Edge Monitor</div>
-        <div class="brand-sub">Simulated playback &middot; ESP #4 &middot; real ESPset feature records</div>
+        <div class="brand-sub">Simulated playback on ESP #4 using real ESPset feature records</div>
       </div>
     </div>
     <div class="status">
-      <span class="wifi"><span class="dot"></span>Local Wi-Fi &middot; connected</span>
+      <span class="wifi"><svg class="wifi-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg>Local Wi-Fi connected</span>
       <span class="clock" id="clock">T+00:00</span>
     </div>
   </div>
@@ -152,13 +152,13 @@
         <span class="badge badge-label" id="labelBadge">Normal</span>
       </div>
       <svg id="specChart" height="140" viewBox="0 0 400 140"></svg>
-      <div style="font-size:11px;color:#8A94A6;margin-top:4px;">reconstructed from peak1x, peak2x &amp; decay features (a, b) &mdash; not raw signal</div>
+      <div style="font-size:11px;color:#8A94A6;margin-top:4px;">Reconstructed from peak1x, peak2x and decay features (a, b), not raw signal</div>
     </div>
 
     <div class="panel">
       <div class="panel-title" style="margin-bottom:10px;">&#9650; AI EVENT LOG</div>
       <div class="log-list" id="logList">
-        <div class="log-empty">No anomalies flagged yet &mdash; press Play</div>
+        <div class="log-empty">No anomalies flagged yet. Press Play to begin.</div>
       </div>
     </div>
 

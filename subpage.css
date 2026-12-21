@@ -2,9 +2,10 @@
 :root{--cream:#FBF5EA;--sand:#F3E7D2;--ink:#1F1A15;--muted:#4A4137;--terra:#B23F16;--terra-dark:#8F3010;--green:#1E5A3F;--sky:#DCEBF5;--line:#E3D5BC}
 html{font-size:19px}
 body{background:var(--cream)!important;color:var(--ink)!important;font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:1rem;line-height:1.6}
-.site-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.7rem 1.4rem;background:rgba(251,245,234,.97);border-bottom:2px solid var(--line);font-weight:800}
+.site-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.7rem 1.4rem;background:rgba(251,245,234,.82);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--line);box-shadow:inset 0 -1px 0 rgba(255,255,255,.5);font-weight:800}
+@media(prefers-reduced-transparency:reduce){.site-nav{background:var(--cream);backdrop-filter:none;-webkit-backdrop-filter:none}}
 .site-nav a{color:var(--terra-dark);text-decoration:none}
-.site-nav a:hover{text-decoration:underline}
+@media(hover:hover) and (pointer:fine){.site-nav a:hover{text-decoration:underline}}
 .site-nav .name{font-family:"Fraunces",Georgia,serif;color:var(--ink)}
 .intro{max-width:1100px;margin:1.4rem auto 0;padding:0 1.4rem}
 .intro .box{background:#fff;border:2px solid var(--line);border-radius:18px;padding:1.2rem 1.5rem;box-shadow:0 4px 0 var(--line)}

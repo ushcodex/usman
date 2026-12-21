@@ -35,7 +35,8 @@ body{padding:1.5rem;max-width:900px;margin:0 auto}
   font-size:.95rem;font-weight:700;cursor:pointer;
   white-space:nowrap;transition:opacity .15s
 }
-.print-btn:hover{opacity:.85}
+.print-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(hover:hover) and (pointer:fine){.print-btn:hover{opacity:.85}}
 
 /* ─── CV Paper ─── */
 .cv{
@@ -59,8 +60,7 @@ body{padding:1.5rem;max-width:900px;margin:0 auto}
 /* Section */
 .cv-section{margin-top:.9rem;page-break-inside:avoid}
 .cv-section-title{
-  font-size:10pt;font-weight:700;text-transform:uppercase;
-  letter-spacing:.1em;color:var(--accent);
+  font-size:10.5pt;font-weight:700;color:var(--accent);
   border-bottom:1.5px solid var(--line);
   padding-bottom:.15rem;margin-bottom:.5rem;
 }
@@ -116,7 +116,7 @@ ul.bul li{margin:.1rem 0;font-size:9.5pt}
 
   <!-- Header -->
   <div class="cv-name">Usman Shehu Ahmad</div>
-  <div class="cv-title">Chemical Engineer · Process Design · Computational Chemistry · Applied AI</div>
+  <div class="cv-title">Chemical Engineer, Process Design, Computational Chemistry, Applied AI</div>
   <div class="cv-contact">
     <span>ushcodexshehu@gmail.com</span>
     <span>+2349042697896</span>
@@ -210,7 +210,7 @@ ul.bul li{margin:.1rem 0;font-size:9.5pt}
         <span class="entry-title">10,000 TPA Battery-Grade Lithium Carbonate Plant Design</span>
         <span class="entry-date">2026</span>
       </div>
-      <div class="entry-sub">Final-year design project · ABU Zaria · NSChE National Research Competition</div>
+      <div class="entry-sub">Final-year design project, ABU Zaria (NSChE National Research Competition)</div>
       <ul class="bul">
         <li>Designed a spodumene-to-lithium carbonate plant using the sulfuric acid roasting route in Aspen Plus, achieving 86.44% overall lithium recovery.</li>
         <li>Sized 20 process units, estimated a $154.7M capital cost, built a market-linked economic model, and created an interactive 3D layout in Three.js at usman.engineer/plant-layout.</li>
@@ -269,7 +269,7 @@ ul.bul li{margin:.1rem 0;font-size:9.5pt}
         <span class="entry-title">10 TPD Shea Butter Biorefinery (Kadanya)</span>
         <span class="entry-date">2026</span>
       </div>
-      <div class="entry-sub">Feasibility study and plant design · CBYG 2026 · ABU Zaria</div>
+      <div class="entry-sub">Feasibility study and plant design, CBYG 2026 (ABU Zaria)</div>
       <ul class="bul">
         <li>Engineered a zero-waste mechanical shea kernel biorefinery integrated with a rotary pyrolysis kiln producing 1,212 tonnes/year of Grade 1 shea butter, 522 tonnes/year of biochar, and 735 tonnes/year of bio-oil.</li>
         <li>Produced a Class 3 capital estimate with a 14.6% internal rate of return, winning the Best Project Award and selection for ICERFE.</li>
